@@ -121,12 +121,6 @@ parameters:
 			path: src/SchemaFormatter.php
 
 		-
-			message: '#^Parameter \#1 \$array_arg of function sort contains unresolvable type\.$#'
-			identifier: argument.unresolvableType
-			count: 1
-			path: src/SchemaValidator.php
-
-		-
 			message: '#^Strict comparison using \=\=\= between null and string will always evaluate to false\.$#'
 			identifier: identical.alwaysFalse
 			count: 1
